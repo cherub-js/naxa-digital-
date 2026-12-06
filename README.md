@@ -1,2 +1,2 @@
-# naxa-digital-
+# nexa-digital-
 Modern Digital Solutions Agency Website
